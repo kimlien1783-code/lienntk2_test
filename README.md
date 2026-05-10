@@ -1,0 +1,2 @@
+# lienntk2_test
+LANDING PAGE KHÓA AI VIBE 2026
